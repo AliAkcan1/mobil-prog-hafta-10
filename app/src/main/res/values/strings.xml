@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Öğrenci Veritabanı</string>
+    <string name="toolbar_title">Öğrenci kayıtları</string>
+    <string name="toolbar_subtitle">SQLite ile ekle, listele, güncelle veya sil</string>
+
+    <string name="section_form">Kayıt bilgileri</string>
+    <string name="section_actions">İşlemler</string>
+    <string name="section_results">Kayıt listesi</string>
+    <string name="results_hint">Kayıtları görmek için «Listeyi yenile»e dokunun veya yeni kayıt ekleyin.</string>
+
+    <string name="hint_id">Kayıt numarası (ID)</string>
+    <string name="hint_id_helper">Sadece silme ve güncelleme için gereklidir</string>
+    <string name="hint_ad">Ad</string>
+    <string name="hint_soyad">Soyad</string>
+    <string name="hint_yas">Yaş</string>
+    <string name="hint_sehir">Şehir</string>
+
+    <string name="btn_add">Kayıt ekle</string>
+    <string name="btn_list">Listeyi yenile</string>
+    <string name="btn_delete">Kaydı sil</string>
+    <string name="btn_update">Kaydı güncelle</string>
+</resources>
